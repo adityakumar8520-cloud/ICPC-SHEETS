@@ -1,5 +1,5 @@
 /*
- * Problem: H. One Prime
+ * Problem: H. Problem
  * Sheet: ICPC Assiut University Community
  * Link: https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/H
  * Language: Java 21
